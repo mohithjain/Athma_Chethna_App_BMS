@@ -98,7 +98,7 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFFCEBCB),
+      backgroundColor: const Color.fromRGBO(252, 235, 203, 1),
       resizeToAvoidBottomInset: false,
       body: Stack(
         children: [
